@@ -1,0 +1,5 @@
+#include <appinfo.rh>
+#include <sss.rsg>
+UID2 KUidAppRegistrationResourceFile
+UID3 0xE0A7B015
+RESOURCE APP_REGISTRATION_INFO { app_file = "sss"; localisable_resource_file = "\\resource\\apps\\sss"; localisable_resource_id = R_SSS_INFO; }
